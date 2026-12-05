@@ -1,0 +1,16 @@
+# build output
+bin/
+.d/
+-p/
+compile_commands.json
+.cache/
+*.zip
+
+# never commit secrets or personal settings
+.env
+.env.*
+*.pem
+*.key
+credentials*
+.vscode/
+.claude/
